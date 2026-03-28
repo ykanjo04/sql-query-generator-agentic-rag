@@ -124,7 +124,7 @@ Without RAG, the LLM would have to *guess* the database structure, leading to fr
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/sql-query-generator-agentic-rag.git
+   git clone https://github.com/ykanjo04/sql-query-generator-agentic-rag.git
    cd sql-query-generator-agentic-rag
    ```
 
