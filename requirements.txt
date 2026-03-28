@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-community
+langchain-google-genai
+langchainhub
+faiss-cpu
+python-dotenv
+nest_asyncio
